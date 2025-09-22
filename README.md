@@ -1,16 +1,15 @@
-## Hi there 👋
+# Analytics Portfolio
+💻 __[LinkedIn Profile](https://www.linkedin.com/in/mattia-bieler)__ <br>
+📫 __mattia.bieler@outlook.com__
 
-<!--
-**Mattia-Bieler/Mattia-Bieler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📌 __[Football Transfer Window Project](https://github.com/Mattia-Bieler/Football_Transfer_Window_Project)__ <br>
+📌 __[Healthcare Appointments Project](https://github.com/Mattia-Bieler/Healthcare_Appointments_Project.git)__ <br>
+📌 __[Supermarket Customer Information Project](https://github.com/Mattia-Bieler/Supermarket_Customer_Information_Project.git)__ 
 
-Here are some ideas to get you started:
+I transitioned into data analytics with a background in hospitality and a degree in International Relations and History from SOAS University of London. While managing stock at the Peppertree Thai Restaurant, I went beyond routine inventory tasks by building an Excel table to monitor stock levels, sparking my passion for data analytics. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+In November 2023, I completed the London School of Economics and Political Science (LSE) __[Data Analytics Career Accelerator](https://github.com/Mattia-Bieler/LSE_Data_Analytics_Career_Accelerator.git)__ with distinction, gaining hands-on experience with Excel, Python, R, SQL, and Tableau. As part of this course, I completed a Data Analyst internship at the Bank of England, where I led the sentiment analysis, built a dashboard, organised meetings, and presented insights to stakeholders. These experiences formed the foundation for my transition into a professional setting as a Data Analyst.
+
+After the LSE course, I held several roles at Randstad UK, which were HR Systems & Data Analyst, Data Analyst, and Business Analyst. In these roles, my responsibilities included updating HR systems and reports, building dashboards, and creating user stories. I also led the data collection for the 2024 Gender & Ethnicity Pay Gap Report and facilitated stakeholder meetings to identify pain points and process inefficiencies. These experiences strengthened my attention to detail, communication, critical thinking, problem solving, and stakeholder management, enabling me to support data-driven decision-making and strategic planning.
+
+After leaving Randstad UK in July 2025, I currently work as a Junior Data Analyst at RLB Digital. In my first month, I built a Python script that automates job title standardisation using natural language processing (NLP) techniques and began developing Power BI visualisations to support reporting needs.
