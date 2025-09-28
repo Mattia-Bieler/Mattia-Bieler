@@ -6,6 +6,8 @@
 📌 __[Healthcare Appointments Project](https://github.com/Mattia-Bieler/Healthcare_Appointments_Project.git)__ <br>
 📌 __[Supermarket Customer Information Project](https://github.com/Mattia-Bieler/Supermarket_Customer_Information_Project.git)__ 
 
+📌 __[Downloadable Savings Tracker](https://github.com/Mattia-Bieler/Savings_Tracker.git)__
+
 I transitioned into data analytics with a background in hospitality and a degree in International Relations and History from SOAS University of London. While managing stock at the Peppertree Thai Restaurant, I went beyond routine inventory tasks by building an Excel table to monitor stock levels, sparking my passion for data analytics. 
 
 In November 2023, I completed the London School of Economics and Political Science (LSE) __[Data Analytics Career Accelerator](https://github.com/Mattia-Bieler/LSE_Data_Analytics_Career_Accelerator.git)__ with distinction, gaining hands-on experience with Excel, Python, R, SQL, and Tableau. As part of this course, I completed a Data Analyst internship at the Bank of England, where I led the sentiment analysis, built a dashboard, organised meetings, and presented insights to stakeholders. These experiences formed the foundation for my transition into a professional setting as a Data Analyst.
