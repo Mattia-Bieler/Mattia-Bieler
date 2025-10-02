@@ -6,7 +6,7 @@
 📌 __[Healthcare Appointments Project](https://github.com/Mattia-Bieler/Healthcare_Appointments_Project.git)__ <br>
 📌 __[Supermarket Customer Information Project](https://github.com/Mattia-Bieler/Supermarket_Customer_Information_Project.git)__ 
 
-📌 __[Downloadable Savings Tracker](https://github.com/Mattia-Bieler/Savings_Tracker.git)__
+📌 __[Downloadable Excel Savings Tracker](https://github.com/Mattia-Bieler/Savings_Tracker.git)__
 
 I transitioned into data analytics with a background in hospitality and a degree in International Relations and History from SOAS University of London. While managing stock at the Peppertree Thai Restaurant, I went beyond routine inventory tasks by building an Excel table to monitor stock levels, sparking my passion for data analytics. 
 
