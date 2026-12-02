@@ -2,6 +2,7 @@
 💻 __[LinkedIn Profile](https://www.linkedin.com/in/mattia-bieler)__ <br>
 📫 __mattia.bieler@outlook.com__
 
+📌 __[Game Reviews and Sales Project - WIP](https://github.com/Mattia-Bieler/Game_Reviews-Sales_Project)__ <br>
 📌 __[Football Transfer Window Project](https://github.com/Mattia-Bieler/Football_Transfer_Window_Project)__ <br>
 📌 __[Healthcare Appointments Project](https://github.com/Mattia-Bieler/Healthcare_Appointments_Project.git)__ <br>
 📌 __[Supermarket Customer Information Project](https://github.com/Mattia-Bieler/Supermarket_Customer_Information_Project.git)__ 
